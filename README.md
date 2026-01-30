@@ -1,8 +1,8 @@
 # 002 Introduction to Trading
-## 🧠 Author
+## Author
 **José Armando Melchor Soto – ITESO**
 
-# 📈 Systematic Trading Strategy – BTC/USDT
+# Systematic Trading Strategy – BTC/USDT
 
 
 This project develops a **systematic trading strategy** that integrates multiple **technical indicators**, dynamic position sizing, and **Bayesian hyperparameter optimization** to achieve consistent **risk-adjusted returns** in the cryptocurrency market.  
@@ -10,7 +10,7 @@ It lays the groundwork for more resilient and intelligent trading systems that b
 
 ---
 
-## ⚙️ Methodology
+## Methodology
 
 ### Data
 - **Asset:** BTC/USDT  
@@ -25,7 +25,7 @@ Data preprocessing involved removing missing values, chronological ordering, and
 
 ---
 
-## 📊 Indicators
+## Indicators
 
 | Indicator | Description | Purpose |
 |------------|-------------|----------|
@@ -37,7 +37,7 @@ The strategy follows a **2-out-of-3 confirmation rule**, requiring at least two 
 
 ---
 
-## 💼 Trading Logic
+## Trading Logic
 
 - **Buy (Long):** At least two bullish signals.  
 - **Sell (Short):** At least two bearish signals.  
@@ -48,7 +48,7 @@ A **transaction fee of 0.125%** per operation was included to ensure realistic b
 
 ---
 
-## 💰 Position Management
+## Position Management
 
 - **Initial capital:** \$1,000,000  
 - **Transaction cost:** 0.125%  
@@ -60,7 +60,7 @@ This risk management structure maintains consistent returns while minimizing dra
 
 ---
 
-## 🧠 Hyperparameter Optimization (Optuna)
+## Hyperparameter Optimization (Optuna)
 
 The optimization process uses **Optuna** to maximize the **Calmar Ratio**, balancing profitability and maximum drawdown.  
 A total of **50 trials** were conducted.
@@ -95,7 +95,7 @@ A total of **50 trials** were conducted.
 
 ---
 
-## 📈 Performance Overview
+## Performance Overview
 
 | Dataset | Calmar | Sharpe | Sortino | Max DD | Win Rate | Total Return | Final Capital |
 |----------|---------|---------|----------|---------|-----------|---------------|----------------|
@@ -107,7 +107,7 @@ The validation period shows strong recovery and confirms **robustness and adapta
 
 ---
 
-## ⚠️ Risk Analysis
+## Risk Analysis
 
 - Volatility filters reduce exposure in unstable conditions.  
 - Stop-loss and take-profit dynamically adjust with market volatility.  
@@ -121,7 +121,7 @@ The validation period shows strong recovery and confirms **robustness and adapta
 
 ---
 
-## 🧾 Conclusions
+## Conclusions
 
 - The **RSI–Momentum–Volatility** trio, combined with the **2/3 confirmation rule**, improved signal reliability and reduced noise.  
 - **Optuna** hyperparameter tuning achieved strong **risk-adjusted performance**.  
@@ -130,7 +130,7 @@ The validation period shows strong recovery and confirms **robustness and adapta
 
 ---
 
-## 🧰 Technologies and Tools
+## Technologies and Tools
 
 **Language:** Python  
 **Libraries:**
@@ -145,7 +145,7 @@ The validation period shows strong recovery and confirms **robustness and adapta
 
 ---
 
-## 🗂️ Repository Structure
+## Repository Structure
 
 project/
 │
@@ -172,7 +172,7 @@ project/
 
 ---
 
-## ⚙️ Installation, Execution, and Example Output
+## Installation, Execution, and Example Output
 
 To reproduce the results of this project and visualize the performance metrics, follow these steps:
 
